@@ -22,3 +22,23 @@
 > Progressing on the [core code](https://imgur.com/Nwh9lBH)
 
 ***
+
+* 8/06 - Preparing to debug the core code:
+
+> Fixed [errors](https://imgur.com/F7XlNm9) after cloning
+
+***
+
+* 10/06 - Completion code
+
+> [Discussions](https://imgur.com/1mpKWiY) on how we would tackle completion
+
+> We tested the code by [adjusting the motor speeds](https://imgur.com/nzEMiq7) and was able to have the robot [complete the completion maze](https://imgur.com/x7UruSQ)
+
+***
+
+
+
+
+
+
