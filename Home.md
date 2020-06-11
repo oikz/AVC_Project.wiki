@@ -1,9 +1,10 @@
 # AVC_Team Log
-* 3/06 - Initial setup of github, plan, etc. as well as setting a regular schedule for us to discuss
+***
+* ### 3/06 - Initial setup of github, plan, etc. as well as setting a regular schedule for us to discuss
 
 ***
 
-* 4/06 - Finish the plan (and formatting):
+* ### 4/06 - Finish the plan (and formatting):
 
 > [Discussing a team name](https://imgur.com/GaILVFB)  
 
@@ -13,7 +14,7 @@
 ***
 
 
-* 6/06 - Continued discussion of our first goals:
+* ### 6/06 - Continued discussion of our first goals:
 
 > The layout of our project log; we [considered using a writeup only](https://imgur.com/QnYww0E) but [settled on using screenshots](https://imgur.com/A0ls8Jk)
 
@@ -23,13 +24,13 @@
 
 ***
 
-* 8/06 - Preparing to debug the core code:
+* ### 8/06 - Preparing to debug the core code:
 
 > Fixed [errors](https://imgur.com/F7XlNm9) after cloning
 
 ***
 
-* 10/06 - Completion code
+* ### 10/06 - Completion code
 
 > [Discussions](https://imgur.com/1mpKWiY) on how we would tackle completion
 
@@ -37,7 +38,9 @@
 
 ***
 
+* ### 11/06 - Further discussions on debugging, commits and the challenge
 
+> In call, an [idea](https://imgur.com/EcjFjWy) was proposed and agreed on for how to make the robot complete the challenge maze 
 
 
 
