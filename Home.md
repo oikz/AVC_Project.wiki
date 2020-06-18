@@ -42,6 +42,10 @@
 
 > In call, an [idea](https://imgur.com/EcjFjWy) was proposed and agreed on for how to make the robot complete the challenge maze 
 
+* ### 18/06 - Robot progress on each course
 
+> [How far it gets](https://imgur.com/TbKzciQ)
+
+> As of 18/06, the robot is able to complete both core and completion (using the option of 1, in the robot startup) and part of challenge (using option 2 in the robot startup)
 
 
