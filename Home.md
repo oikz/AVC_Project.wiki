@@ -44,7 +44,7 @@
 
 * ### 15/06 - Challenge code update
 
-> Jacob [notified](https://imgur.com/3C1SMLR) us that he had coded some starting code for challenge, that allowed some resurrection to the path that the robot travelled in but did not allow the robot to fully turn at the first bend. The robot turns a little at the first bend but not fully. 
+> Jacob [notified](https://imgur.com/3C1SMLR) us that he had coded some starting code for challenge, that allowed some resurrection to the path that the robot travelled in but did not allow the robot to fully turn at the first bend. The robot turns a little at the first bend but not fully. Charles [joins](https://imgur.com/VZaK0az) Jacob in attempting to make the robot turn properly.
 
 * ### 18/06 - Robot progress on each course
 
