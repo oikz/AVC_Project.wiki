@@ -52,7 +52,7 @@
 
 > Charles [hasn't](https://imgur.com/QFFfXLq) been successful in getting any successful turning from the robot. Jacob was to achieve 2 successful turns for the first two bends of the challenge course, [showing](https://imgur.com/pVBuJf6) how he went about doing so.
 
-Being unsuccessful in the challenge department we moved on to making the code [neater](https://imgur.com/KjuZVTH) by organising certain parts of the main function into a separate function. The separate function created was named whiteArrayGenerator.
+> Being unsuccessful in the challenge department we moved on to making the code [neater](https://imgur.com/KjuZVTH) by organising certain parts of the main function into a separate function. The separate function created was named whiteArrayGenerator.
 
 * ### 18/06 - Robot progress on each course
 
