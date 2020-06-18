@@ -48,6 +48,10 @@
 
 > Charles and Jacob [discussed](https://imgur.com/aQ0maee) how to go about editing Jacob's code to allow for successful turning. Upon doing so a [realisation](https://imgur.com/6B9JyqG) was made that the current code may not suffice and that arrays may be required for detection.
 
+* ### 16/06 - Challenge code update
+
+> Charles [hasn't](https://imgur.com/QFFfXLq) been successful in getting any successful turning from the robot. Jacob was to achieve 2 successful turns for the first two bends of the challenge course, [showing](https://imgur.com/pVBuJf6) how he went about doing so.
+
 * ### 18/06 - Robot progress on each course
 
 > [How far it gets](https://imgur.com/TbKzciQ)
