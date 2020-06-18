@@ -42,6 +42,12 @@
 
 > In call, an [idea](https://imgur.com/EcjFjWy) was proposed and agreed on for how to make the robot complete the challenge maze 
 
+* ### 15/06 - Challenge code update
+
+> (https://imgur.com/3C1SMLR)
+
+> Jacob notified us that he had coded some starting code for challenge, that allowed some resurrection to the path that the robot travelled in but did not allow the robot to fully turn at the first bend. The robot turns a little at the first bend but not fully. 
+
 * ### 18/06 - Robot progress on each course
 
 > [How far it gets](https://imgur.com/TbKzciQ)
