@@ -1,46 +1,34 @@
 # AVC_Team Log
-***
-* ### 3/06 - Initial setup of github, plan, etc. as well as setting a regular schedule for us to discuss
 
-***
+* ### 3/06 - Initial setup of github, plan, setting a regular schedule for us to discuss, etc.
 
-* ### 4/06 - Finish the plan (and formatting):
+* ### 4/06 - Finish the plan (and formatting)
 
-> [Discussing a team name](https://imgur.com/GaILVFB)  
+> Discussions and suggestions for a [team name](https://imgur.com/GaILVFB) then after coming to a decision we ensured that Geany/CLion is working on everyone's devices
+ 
+* ### 6/06 - Continued discussion of our first goals
 
-> Ensuring Geany/CLion is working on everyone's devices
-  
+> Concerning the layout of our project log, we [considered using only a writeup](https://imgur.com/QnYww0E) but [settled on utilising screenshots](https://imgur.com/A0ls8Jk) as well for evidence of our progress.
 
-***
+> The addition of [branches](https://imgur.com/GgrjWhR), [merging](https://imgur.com/aAiyhvz) and generally learning how to operate on Github.
 
+> We made a start - and quite a bit of progress - on the [core code](https://imgur.com/Nwh9lBH)
 
-* ### 6/06 - Continued discussion of our first goals:
+* ### 8/06 - Preparing to debug the core code
 
-> The layout of our project log; we [considered using a writeup only](https://imgur.com/QnYww0E) but [settled on using screenshots](https://imgur.com/A0ls8Jk)
-
-> The addition of [branches](https://imgur.com/GgrjWhR), [merging](https://imgur.com/aAiyhvz), learning how to operate on Github
-
-> Progressing on the [core code](https://imgur.com/Nwh9lBH)
-
-***
-
-* ### 8/06 - Preparing to debug the core code:
-
-> Fixed [errors](https://imgur.com/F7XlNm9) after cloning
-
-***
+> Due to a member being on a different OS, there were errors that appeared when she cloned the code in the repo. These [errors](https://imgur.com/F7XlNm9) were able to be fixed after some time.
 
 * ### 10/06 - Completion code
 
-> [Discussions](https://imgur.com/1mpKWiY) on how we would tackle completion
+> With the robot being able to run the core course, we had a [discussion](https://imgur.com/1mpKWiY) on how we might tackle completion
 
-> We tested the code by [adjusting the motor speeds](https://imgur.com/nzEMiq7) and was able to have the robot [complete the completion maze](https://imgur.com/x7UruSQ)
-
-***
+> We tested the code by [adjusting the motor speeds](https://imgur.com/nzEMiq7), altering the values in the vLeft and vRight calculation. The values we tested were [1.5](https://imgur.com/PKEoRJZ) (disappears before the 3rd turn), [1.1](https://imgur.com/UWPlveL) (disappears at the ), [1.2](https://imgur.com/cq0JXIb) (disappears after turning in the wrong direction at the 3rd), [1.3](https://imgur.com/jBHFnoX) (disappears before the 4th turn) and [1.4](https://imgur.com/H0vZ2uW) (disappears before the 7th turn). However we were able to have the robot [complete the completion maze](https://imgur.com/x7UruSQ) at [1.25](https://imgur.com/I7TpdpC).
 
 * ### 11/06 - Further discussions on debugging, commits and the challenge
 
-> In call, an [idea](https://imgur.com/EcjFjWy) was proposed and agreed on for how to make the robot complete the challenge maze 
+> We had a meeting and in call we discussed whether there was anything that required debugging, how to go about that and thinking about making sure our commits were consistent.
+
+> We also discussed ideas on how we would be able to make the robot run on the challenge course; an [idea](https://imgur.com/EcjFjWy) was proposed.
 
 * ### 15/06 - Challenge code update
 
